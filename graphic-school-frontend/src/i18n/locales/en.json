@@ -125,7 +125,10 @@
     "clearCache": "Clear Cache",
     "keyHint": "e.g., auth.login, messages.success",
     "groupHint": "Default: messages",
-    "valuePlaceholder": "Enter translation text"
+    "valuePlaceholder": "Enter translation text",
+    "students": "Students",
+    "instructors": "Instructors",
+    "admins": "Admins"
   },
   "language": {
     "switch": "Switch Language",
@@ -141,4 +144,3 @@
     "validationError": "Validation error"
   }
 }
-

@@ -193,6 +193,30 @@ onMounted(async () => {
   await loadRoles();
   await loadItems();
 });
+
+
+
+console.log("\n\n\n\n\nHello World\n\n\n\n\n");
+
+async function testApiCall() {
+  try {
+    const response = await get('/admin/dashboard/students');
+    console.log('Students API response:', response);
+  } catch (err) {
+    console.error('API error:', err);
+  }
+}
+
+
+testApiCall();
+
+
+
+
+
+
+
+
 </script>
 
 <style scoped>
@@ -214,4 +238,3 @@ dialog {
   box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
 }
 </style>
-

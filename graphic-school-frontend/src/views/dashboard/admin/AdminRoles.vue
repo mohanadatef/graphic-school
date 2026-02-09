@@ -97,6 +97,15 @@ async function loadRoles() {
       roles.value = [];
     }
     console.log('Roles loaded:', roles.value);
+
+    console.log("\n\n\n\n\n");
+
+    console.log(roles.value.length);
+
+
+
+
+
   } catch (err) {
     console.error('Error loading roles:', err);
     roles.value = [];

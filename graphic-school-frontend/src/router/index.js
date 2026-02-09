@@ -237,6 +237,27 @@ const dashboardChildren = [
     props: true,
     meta: { middleware: [authMiddleware, roleMiddleware('admin')] },
   },
+  {
+    path: 'admin/students',
+    name: 'admin-students-info',
+    component: () => import('../views/dashboard/admin/Students.vue'),
+    props: true,
+    meta: { middleware: [authMiddleware, roleMiddleware('admin')] },
+  },
+  {
+    path: 'admin/instructors',
+    name: 'admin-instructors-info',
+    component: () => import('../views/dashboard/admin/Instructors.vue'),
+    props: true,
+    meta: { middleware: [authMiddleware, roleMiddleware('admin')] },
+  },
+  {
+    path: 'admin/admins',
+    name: 'admin-admins-info',
+    component: () => import('../views/dashboard/admin/Admins.vue'),
+    props: true,
+    meta: { middleware: [authMiddleware, roleMiddleware('admin')] },
+  },
 
   // Instructor routes
   {

@@ -125,7 +125,7 @@
           </button>
         </div>
       </header>
-      <main class="p-4 md:p-8 bg-slate-50 dark:bg-slate-900">
+      <main class="p-4 md:p-8 bg-slate-50 dark:bg-slate-900 bg-primary p-4">
         <router-view />
       </main>
     </div>
@@ -171,6 +171,9 @@ const adminLinks = computed(() => [
   { labelKey: 'admin.sliders', to: '/dashboard/admin/sliders', icon: 'sliders' },
   { labelKey: 'admin.settings', to: '/dashboard/admin/settings', icon: 'settings' },
   { labelKey: 'admin.contacts', to: '/dashboard/admin/contacts', icon: 'contacts' },
+  { labelKey: 'admin.students', to: '/dashboard/admin/students', icon: 'students' },
+  { labelKey: 'admin.instructors', to: '/dashboard/admin/instructors', icon: 'instructors' },
+  { labelKey: 'admin.admins', to: '/dashboard/admin/admins', icon: 'admins' }
 ]);
 
 const instructorLinks = computed(() => [

@@ -85,6 +85,9 @@ Route::middleware('auth:api')->group(function () {
     // Admin routes
     Route::prefix('admin')->middleware('role:admin')->group(function () {
         Route::get('/dashboard', DashboardController::class);
+        Route::get('/dashboard/students', [DashboardController::class , 'getAllStudents']);
+        Route::get('/dashboard/instructors', [DashboardController::class , 'getAllInstructors']);
+        Route::get('/dashboard/admins', [DashboardController::class , 'getAllAdmins']);
 
         Route::apiResource('users', UserController::class);
         Route::apiResource('roles', RoleController::class);
